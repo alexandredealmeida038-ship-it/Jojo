@@ -1,0 +1,152 @@
+/* Importação de uma fonte dramática (JoJo-like) e uma padrão */
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Playfair+Display:ital,wght@1,700&display=swap');
+
+/* Reset e Estilo Base */
+body {
+    font-family: 'Playfair Display', serif; /* Fonte estilizada e dramática */
+    margin: 0;
+    padding: 0;
+    background-color: #1a0033; /* Roxo escuro para o fundo (Noite em Morioh) */
+    color: #f0f0f0; /* Texto claro */
+    line-height: 1.6;
+}
+
+/* Estilo do Cabeçalho - Alto Contraste */
+.cabecalho-jojo {
+    background-color: #330066; /* Roxo mais vibrante */
+    color: #ffc107; /* Amarelo/Dourado para contraste */
+    padding: 25px 0;
+    text-align: center;
+    border-bottom: 5px solid #ff00ff; /* Borda Rosa Choque/Magenta Bizarra */
+    box-shadow: 0 5px 15px rgba(255, 0, 255, 0.3);
+}
+
+.cabecalho-jojo h1 {
+    font-family: 'Chakra Petch', sans-serif; /* Fonte dramática e condensada */
+    margin-top: 0;
+    font-size: 3em;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px #00e600; /* Sombra verde */
+}
+
+/* Navegação */
+.cabecalho-jojo nav a {
+    color: #ffc107;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border: 1px solid transparent;
+    transition: all 0.3s;
+}
+
+.cabecalho-jojo nav a:hover {
+    color: #ff00ff;
+    background-color: rgba(255, 193, 7, 0.1);
+    border: 1px solid #ff00ff;
+}
+
+/* Container Principal */
+.container-jojo {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Estilo das Seções */
+.secao-jojo {
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.3); /* Fundo semi-transparente escuro */
+}
+
+.secao-jojo h2 {
+    color: #00e600; /* Título Verde-Limão para alto contraste */
+    border-bottom: 3px solid #ffc107;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 2em;
+}
+
+/* Layout de Personagens em 3 Colunas (Grid) */
+.personagens-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Três colunas de tamanho igual */
+    gap: 30px; /* Espaço entre as colunas */
+    background-color: transparent; /* Remove o fundo da seção para que apenas os cards tenham fundo */
+    padding: 0;
+}
+
+.card-personagem {
+    background-color: #330066; /* Roxo escuro para o card */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.4); /* Sombra Magenta/Rosa */
+    text-align: center;
+}
+
+.card-personagem h3 {
+    color: #ff00ff; /* Magenta vibrante */
+    margin-bottom: 5px;
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+.card-personagem .legenda {
+    color: #ffc107;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+/* Card Central (Para quebrar o layout) */
+.card-personagem.central {
+    background-color: #00e600; /* Card central com cor de destaque (verde) */
+    color: #1a0033;
+    padding: 40px 20px;
+    border: 3px dashed #ff00ff;
+}
+
+.card-personagem.central .destaque {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #330066;
+}
+
+/* Estilo das Imagens */
+.imagem-jojo img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+    border: 3px solid #ffc107; /* Borda Amarela */
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.stand-info {
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+}
+
+/* Rodapé */
+.rodape-jojo {
+    background-color: #111;
+    color: #ff00ff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-family: 'Chakra Petch', sans-serif;
+    letter-spacing: 3px;
+    font-size: 1.1em;
+}
+
+/* Responsividade (Para dispositivos menores) - Iniciante */
+@media (max-width: 768px) {
+    .personagens-grid {
+        grid-template-columns: 1fr; /* Em telas pequenas, as 3 colunas viram 1 */
+    }
+}
